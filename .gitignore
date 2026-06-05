@@ -1,0 +1,15 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Uploaded files and generated data
+backend/uploads/
+backend/data/
+backend/vector_db/
+
+# Frontend
+frontend/node_modules/
+
+# Environment
+.env
